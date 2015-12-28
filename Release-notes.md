@@ -1,5 +1,3 @@
-# Release notes
-
 ### v0.3 (2015-12-28)
 * Added skin for EU server.
 * Added skin for settings.
