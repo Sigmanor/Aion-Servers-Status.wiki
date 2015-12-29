@@ -9,8 +9,3 @@ To install the skin you need to open downloaded **.rmskin** file and follow the 
 ![Screenshot](http://i.imgur.com/lEc5im3.png)  
 For more information about rainmeter go to [official manual](https://docs.rainmeter.net/manual/installing-rainmeter/).  
 
-## Aion NA Server Status
-
-
-
-## Aion EU Statistics
