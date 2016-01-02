@@ -1,3 +1,8 @@
+### v0.4 (2016-01-02)
+* Added new background.
+* Fixed typo.
+* Title changed.
+
 ### v0.3 (2015-12-28)
 * Added skin for EU server.
 * Added skin for settings.
