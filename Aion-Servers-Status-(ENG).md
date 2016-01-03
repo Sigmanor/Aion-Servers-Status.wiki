@@ -4,7 +4,7 @@ Download skin: [GitHub](https://github.com/Sigmanor/Aion-Servers-Status/releases
 ![Screenshot](http://i.imgur.com/aaBjJyt.png)
 
 ## Installing guide
-Download Rainmeter you can [here](https://www.rainmeter.net/) (version 3.2.1 required). Simply run the installer and follow the instructions.  
+Download Rainmeter you can [here](https://www.rainmeter.net/) (version 3.3 required). Simply run the installer and follow the instructions.  
 To install the skin you need to open downloaded **.rmskin** file and follow the instructions. By default, after installation will be load NA skin, to open EU skin, right-click on skin, and choose what you need:  
 ![Screenshot](http://i.imgur.com/lEc5im3.png)  
 For more information about rainmeter go to [official manual](https://docs.rainmeter.net/manual/installing-rainmeter/).  
