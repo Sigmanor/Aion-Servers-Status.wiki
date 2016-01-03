@@ -3,7 +3,7 @@
 ![Screenshot](http://i.imgur.com/aaBjJyt.png)
 
 ## Инструкция по установке (для тех кто не знаком с Rainmeter)
-1. Скачать [Rainmeter v3.2.1](https://www.rainmeter.net/) 
+1. Скачать [Rainmeter v3.3](https://www.rainmeter.net/) 
 1. Установить как обычную программу. 
 1. Скачать сам скин [отсюда](https://github.com/Sigmanor/Aion-Servers-Status/releases/latest/) или на [deviantart](http://sigmanor.deviantart.com/art/Aion-Servers-Status-for-Rainmeter-414586167).
 1. Запустить скачанный файл, в открывшемся окне нажать кнопку **Install**. 
