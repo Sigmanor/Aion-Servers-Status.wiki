@@ -1,3 +1,7 @@
+### v0.5 (2016-01-03)
+* Added check for skin updates.
+* Added [NA] Beritra server.
+
 ### v0.4 (2016-01-02)
 * Added new background.
 * Fixed typo.
