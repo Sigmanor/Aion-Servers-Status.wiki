@@ -1,6 +1,6 @@
 # Описание
 Скин для Rainmeter, отображает статус серверов игры **Aion** на рабочем столе. Присутствуют два скина, для **Aion NA**: отображает статус всех серверов, и для **Aion EU**: отображает количество онлайна на данный момент. 
-![Screenshot](http://i.imgur.com/aaBjJyt.png)
+![Screenshot](http://i.imgur.com/a1gueEj.png)
 
 ## Инструкция по установке (для тех кто не знаком с Rainmeter)
 1. Скачать [Rainmeter v3.3](https://www.rainmeter.net/) 
